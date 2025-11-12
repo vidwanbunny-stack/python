@@ -21,4 +21,4 @@ while num <= end:
         prime_sum += num
     num += 1
 
-print(f"Sum of prime numbers between {start} and {end}: {prime_sum}")
+print(f"Poorna1234 {start} and {end}: {prime_sum}")
